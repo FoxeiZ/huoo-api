@@ -1,0 +1,8 @@
+fastapi[standard]
+python-dotenv
+firebase-admin
+sqlmodel
+google-cloud-firestore
+aiohttp
+aiofiles
+mutagen
